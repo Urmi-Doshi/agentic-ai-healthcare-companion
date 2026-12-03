@@ -1,5 +1,5 @@
 Printed Dataset 36A: Scope Extracted from a Synthetic Request
-From Chapter 13: Legal, Credentialing & Institutional Ethics (p. 231, block P13-01). Fictional MegaStar data for practice only.
+From Chapter 13: Legal, Credentialing & Institutional Ethics (p. 232, block P13-01). Fictional MegaStar data for practice only.
 
 { "patient_mrn": "MS-204417",
   "quote_mrn":   "records of Daniel R. Ashford, MRN MS-204417",

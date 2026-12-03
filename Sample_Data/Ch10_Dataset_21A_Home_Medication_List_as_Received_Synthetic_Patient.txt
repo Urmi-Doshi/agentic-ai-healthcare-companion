@@ -1,5 +1,5 @@
 Printed Dataset 21A: Home Medication List as Received (Synthetic Patient MS-A-3381)
-From Chapter 10: Patient Safety & Acute Clinical Quality Surveillance (p. 183, block P10-02). Fictional MegaStar data for practice only.
+From Chapter 10: Patient Safety & Acute Clinical Quality Surveillance (p. 184, block P10-02). Fictional MegaStar data for practice only.
 
 Outside pharmacy fax and patient-provided list, transcribed:
   Eliquis 5 mg by mouth twice a day

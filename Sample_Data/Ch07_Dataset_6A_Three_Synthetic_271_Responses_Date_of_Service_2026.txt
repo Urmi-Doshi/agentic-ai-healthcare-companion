@@ -1,5 +1,5 @@
 Printed Dataset 6A: Three Synthetic 271 Responses (Date of Service 2026-09-15)
-From Chapter 7: Revenue Cycle Operations II: Mid-Revenue Integrity & Charge Auditing (p. 129, block P07-01). Fictional MegaStar data for practice only.
+From Chapter 7: Revenue Cycle Operations II: Mid-Revenue Integrity & Charge Auditing (p. 130, block P07-01). Fictional MegaStar data for practice only.
 
 R1  MEGASTAR HEALTH PLAN
 ST*271*0001~NM1*IL*1*MEMBER*A****MI*MSH000111~

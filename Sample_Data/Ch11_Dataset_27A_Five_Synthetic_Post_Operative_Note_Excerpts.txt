@@ -1,5 +1,5 @@
 Printed Dataset 27A: Five Synthetic Post-Operative Note Excerpts
-From Chapter 11: Quality Governance, Auditing & Surveillance Registries (about p. 202, block P11-03). Fictional MegaStar data for practice only.
+From Chapter 11: Quality Governance, Auditing & Surveillance Registries (about p. 203, block P11-03). Fictional MegaStar data for practice only.
 
 E1  POD 9: wound erythema with purulent drainage at the superficial
     incision; started cephalexin.

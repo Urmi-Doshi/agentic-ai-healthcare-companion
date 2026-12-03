@@ -1,5 +1,5 @@
 Printed Dataset 6B: Two Synthetic Portal Printouts
-From Chapter 7: Revenue Cycle Operations II: Mid-Revenue Integrity & Charge Auditing (p. 130, block P07-02). Fictional MegaStar data for practice only.
+From Chapter 7: Revenue Cycle Operations II: Mid-Revenue Integrity & Charge Auditing (p. 131, block P07-02). Fictional MegaStar data for practice only.
 
 P1  EVERGLADE MUTUAL HEALTH - MEMBER BENEFITS SUMMARY
 Member: MEMBER D   ID: EMH000444   Plan: Everglade Choice HMO

@@ -1,5 +1,5 @@
 Printed Dataset 12B: Model-Drafted Narrative (Contains Two Planted Defects)
-From Chapter 8: Clinical Operations I: Facility Capacity & Inpatient Throughput (p. 153, block P08-07). Fictional MegaStar data for practice only.
+From Chapter 8: Clinical Operations I: Facility Capacity & Inpatient Throughput (p. 154, block P08-07). Fictional MegaStar data for practice only.
 
 WHY YOU WERE IN THE HOSPITAL
 You stayed in the hospital because extra fluid built up in your body

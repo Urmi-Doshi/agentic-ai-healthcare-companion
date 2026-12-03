@@ -7,7 +7,7 @@ Copy a block between the dashed lines. Replace anything in [square brackets] wit
 Page numbers refer to the paperback edition.
 
 ------------------------------------------------------------------------------
-PAB-01  |  Spreadsheet formula  |  p. 328
+PAB-01  |  Spreadsheet formula  |  p. 329
 Section: Excel/Google Sheets Formula References for Automated p-Chart Control Limits
 ------------------------------------------------------------------------------
 Layout: column A = date, B = records (n), C = exceptions (d)

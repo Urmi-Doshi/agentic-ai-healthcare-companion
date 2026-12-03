@@ -1,5 +1,5 @@
 Printed Dataset 42B: Seven Synthetic Care-Management Note Excerpts
-From Chapter 14: Population Health & Chronic Disease Management (about p. 253, block P14-04). Fictional MegaStar data for practice only.
+From Chapter 14: Population Health & Chronic Disease Management (about p. 254, block P14-04). Fictional MegaStar data for practice only.
 
 N1  Patient states she has been skipping meals because she ran out of
     food stamps two weeks ago.

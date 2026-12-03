@@ -1,5 +1,5 @@
 Printed Dataset 16B: Six Synthetic Referral Excerpts
-From Chapter 9: Clinical Operations II: Care Logistics & Scheduling Optimization (about p. 167, block P09-01). Fictional MegaStar data for practice only.
+From Chapter 9: Clinical Operations II: Care Logistics & Scheduling Optimization (about p. 168, block P09-01). Fictional MegaStar data for practice only.
 
 R1  Referral to Cardiology for evaluation of new atrial fibrillation.
     Referring NPI 1234567893. Attached: EKG, office note.

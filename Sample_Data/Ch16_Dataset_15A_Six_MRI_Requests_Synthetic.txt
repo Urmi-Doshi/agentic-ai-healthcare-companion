@@ -1,5 +1,5 @@
 Printed Dataset 15A: Six MRI Requests (Synthetic)
-From Chapter 16: Across the Continuum: Utilization Management, Ambient Documentation, Oncology and Post-Acute Care (p. 282, block P16-01). Fictional MegaStar data for practice only.
+From Chapter 16: Across the Continuum: Utilization Management, Ambient Documentation, Oncology and Post-Acute Care (p. 283, block P16-01). Fictional MegaStar data for practice only.
 
 TASK: For each criterion in <Criteria>, report FOUND with an exact quote, NOT_FOUND or UNCLEAR.
 RETURN JSON: [{"request": "", "criterion": "", "status": "", "quote": ""}]

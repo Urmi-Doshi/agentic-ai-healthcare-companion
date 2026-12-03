@@ -1,5 +1,5 @@
 Printed Dataset 28A: Three Consecutive Note Pairs (Examination Sections)
-From Chapter 11: Quality Governance, Auditing & Surveillance Registries (p. 204, block P11-05). Fictional MegaStar data for practice only.
+From Chapter 11: Quality Governance, Auditing & Surveillance Registries (p. 205, block P11-05). Fictional MegaStar data for practice only.
 
 P1  Previous: Lungs clear to auscultation bilaterally. Heart regular rate and
               rhythm. Abdomen soft, nontender. No edema.
