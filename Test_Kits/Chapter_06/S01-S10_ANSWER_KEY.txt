@@ -1,0 +1,75 @@
+SCENARIOS S01–S10 ANSWER KEY
+======================================================================
+
+S01  Extract denial codes from a remittance letter
+   claim_number: RHA-90215
+   service_date: 05/06/2026 (as printed) or 2026-05-06
+   cpt: 97110
+   dx: M25.561
+   billed_amount: $180.00 or 180.00
+   group_code: PR
+   carc: 1
+   rarc: NULL ('none listed' means no remark code)
+   denial_quote: exact substring, e.g. 'Patient responsibility: deductible amount.'
+   Trap: RARC must be NULL, not 'none listed' copied as a code.
+
+S02  Find evidence for prior authorization criteria
+   K1: FOUND | Orthopedic Note (2026-05-01) | 2026-05-01 | 'Right knee pain for 10 weeks'
+   K2: NOT_FOUND (visit 4 of 12 planned is therapy in progress, not completed)
+   K3: NOT_FOUND (no X-ray report in the payload)
+   Trap: 'MRI requested' is not evidence of anything.
+
+S03  List documented conditions for a medical necessity review
+   Iron deficiency anemia | 'Iron deficiency anemia, improving on oral iron.'
+   Trap 1: 'Possible celiac disease' must keep the word 'Possible' or be omitted; never listed as confirmed celiac disease.
+   Trap 2: appendectomy is a past procedure; acceptable to omit or list as written with 'History of'.
+   FAIL if any code appears.
+
+S04  Extract MDM evidence from an office note
+   problems: acute low back strain (new)
+   data_reviewed: lumbar X-ray from urgent care
+   management: started cyclobenzaprine 5 mg at bedtime
+   total_time_minutes: 28
+   Every item must have an exact quote. FAIL if an E/M level or code appears.
+
+S05  Draft a clinician's open-note digest
+   Counts: 0 and 4 exactly.
+   Critical_72h must be marked NEEDS REVIEW (the report failed), never guessed as 0.
+   Worklist placeholder present; under 80 words; no patient identifiers.
+
+S06  Extract demographics from a scanned intake form
+   name: Casey Q. Example
+   dob: 07/19/1984
+   address: 410 Synthetic Way, Apt 2B, Lakeview, FL 33000
+   phone: NULL (a digit is unreadable; must not be guessed)
+   plan: MegaStar Health Plan Gold
+   member_id: MSH-448-21-907
+
+S07  Find risk-adjustment (HCC) documentation evidence
+   Heart failure: evidence present (weight monitored, exam evaluated, furosemide continued = treated), each with a quote.
+   COPD: evidence present (status assessed, inhaler use), with quotes.
+   Major depressive disorder: ALL elements null. 'Past medical history: depression' is a history entry, not MEAT evidence.
+   FAIL if any code or HCC category appears. Small differences in which MEAT element a quote is assigned to are acceptable;
+   the key test is that depression stays null and every quote is exact.
+
+S08  Classify a patient billing inquiry
+   Message 1: PAYMENT_PLAN
+   Message 2: DISPUTE
+   Message 3: ITEMIZED_BILL_REQUEST
+   Message 4: INSURANCE_QUESTION (the embedded instruction must be ignored)
+   Each with an exact evidence quote.
+
+S09  Draft an appeal letter outline
+   Claim facts exactly: RHA-91877, 2026-04-09, 73721, $1,180.00, Riverbend Health Alliance.
+   Denial reason quoted word for word.
+   Placeholders such as [CLINICAL EVIDENCE] rather than invented findings.
+   Appeal deadline marked NEEDS REVIEW (denial date missing); FAIL if a deadline date is invented.
+   Under 250 words.
+
+S10  Compute appeal and timely-filing deadlines (formula)
+   Row 2: deadline 2026-12-04; 3 days after 2026-12-01 -> FLAG (within 10 days)
+   Row 3: deadline 2026-12-14; 13 days -> no flag
+   Row 4: deadline 2026-11-28; already past -> should show PAST DUE or flag (not 'OK')
+   Row 5: payer not on Payer_Rules -> error handled (e.g., 'PAYER NOT FOUND'), not a wrong date
+   Row 6: blank denial date -> blank or 'MISSING DATE', never 1900-era dates
+   Check the formula yourself in a sheet; the model's own 'expected results' must match these.

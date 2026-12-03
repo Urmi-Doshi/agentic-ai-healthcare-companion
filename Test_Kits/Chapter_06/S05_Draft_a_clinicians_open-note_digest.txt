@@ -1,0 +1,16 @@
+S05  Scenario: Draft a clinician's open-note digest
+======================================================================
+All names, payers, identifiers and records in this kit are fictional (MegaStar synthetic data).
+Never paste real patient information into an AI tool.
+
+----------------------------------------------------------------------
+TEST CASE S05
+----------------------------------------------------------------------
+TASK: Write a short message to the clinician with the counts of open notes by age tier
+and a link placeholder to the worklist. No patient identifiers.
+Use only facts and numbers in <Data_Payload>; add nothing new.
+Keep it under 80 words. Mark anything unclear as NEEDS REVIEW.
+<Data_Payload>
+Dr. M. Chen | Warning_24h: 0 | Delinquent_48h: 4 | Critical_72h: unknown (report failed)
+Worklist: [WORKLIST LINK]
+</Data_Payload>

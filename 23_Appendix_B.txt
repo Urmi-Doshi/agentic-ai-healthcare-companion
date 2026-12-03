@@ -1,0 +1,31 @@
+Agentic AI in Healthcare Analytics: No-Code AI Agents, Six Sigma, and STAR Format
+Companion Prompt Pack
+Appendix B: Lean Six Sigma Process Capability (Cp/Cpk) and DPMO Calculation Worksheets for AI Pipelines
+==============================================================================
+
+Copy a block between the dashed lines. Replace anything in [square brackets] with your own fictional text.
+Page numbers refer to the paperback edition.
+
+------------------------------------------------------------------------------
+PAB-01  |  Spreadsheet formula  |  p. 328
+Section: Excel/Google Sheets Formula References for Automated p-Chart Control Limits
+------------------------------------------------------------------------------
+Layout: column A = date, B = records (n), C = exceptions (d)
+D2  (daily p)    =IF(AND(ISNUMBER(B2),ISNUMBER(C2),B2>0,C2>=0,C2<=B2),
+                    C2/B2,NA())
+G1  (p-bar)      =SUM(C2:C21)/SUM(B2:B21)      baseline rows only
+E2  (UCL)        =IF(ISNUMBER(D2),MIN(1,$G$1+3*SQRT($G$1*(1-$G$1)/B2)),NA())
+F2  (LCL)        =IF(ISNUMBER(D2),MAX(0,$G$1-3*SQRT($G$1*(1-$G$1)/B2)),NA())
+H2  (signal)     =IF(OR(D2>E2,D2<F2),"INVESTIGATE","")
+
+Sigma level from DPMO in cell J2:
+                 =IF(AND(ISNUMBER(J2),J2>0,J2<1000000),
+                    NORM.S.INV(1-J2/1000000)+1.5,NA())
+Cpk (one-sided upper) from mean K2, sd L2, USL M2:
+                 =IF(AND(ISNUMBER(K2),ISNUMBER(L2),ISNUMBER(M2),L2>0),
+                    (M2-K2)/(3*L2),NA())
+
+
+Copyright (c) 2026 Urmi K. Doshi. OmKrust Press, FL.
+Free for personal and educational use. Not for resale or redistribution.
+All names, records and documents are fictional (MegaStar synthetic data). Never paste real patient information into an AI tool.

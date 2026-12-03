@@ -1,0 +1,18 @@
+Printed Dataset 28A: Three Consecutive Note Pairs (Examination Sections)
+From Chapter 11: Quality Governance, Auditing & Surveillance Registries (p. 204, block P11-05). Fictional MegaStar data for practice only.
+
+P1  Previous: Lungs clear to auscultation bilaterally. Heart regular rate and
+              rhythm. Abdomen soft, nontender. No edema.
+    Current:  Lungs clear to auscultation bilaterally. Heart regular rate and
+              rhythm. Abdomen soft, nontender. No edema.
+
+P2  Previous: Lungs with crackles at both bases. Heart regular rate and rhythm.
+              Abdomen soft, nontender. 2+ edema bilateral lower extremities.
+    Current:  Lungs with faint crackles at right base. Heart regular rate and
+              rhythm. Abdomen soft, nontender. 1+ edema bilateral lower extremities.
+
+P3  Previous: Alert and oriented. Lungs clear. Incision clean, dry, intact.
+              Moves all extremities.
+    Current:  Alert and oriented. Lungs clear. Incision with mild erythema at
+              inferior edge, no drainage. Moves all extremities. Ambulating
+              with walker.

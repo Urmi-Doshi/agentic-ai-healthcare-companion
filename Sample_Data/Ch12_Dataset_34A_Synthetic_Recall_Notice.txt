@@ -1,0 +1,7 @@
+Printed Dataset 34A: Synthetic Recall Notice
+From Chapter 12: Privacy, Cybersecurity & Information Governance (p. 221, block P12-08). Fictional MegaStar data for practice only.
+
+URGENT MEDICAL DEVICE RECALL - CLASS II
+Coralline Medical, Inc. is recalling the CM-IV200 Infusion Pump Set,
+lot numbers L2304-110 through L2304-125, because a valve may stick and
+interrupt flow. Model CM-IV250 is not affected by this recall.

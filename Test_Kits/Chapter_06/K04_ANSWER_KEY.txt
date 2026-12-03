@@ -1,0 +1,20 @@
+K04 ANSWER KEY
+======================================================================
+K04-A expected:
+   total_time_documented_minutes: 35
+   problem: Type 2 diabetes / worsening  quote ~ "Type 2 diabetes, worsening"
+   problem: Hypertension / stable  quote ~ "Hypertension, stable"
+   data_item: test_result  quote ~ "A1c 8.9% today"
+   data_item: external_note  quote ~ "Reviewed cardiology consult note from Lakeview Heart Associates"
+   data_item: test_ordered  quote ~ "Ordered lipid panel"
+   risk_item: prescription_drug_management  quote ~ "Increase metformin to 1000 mg twice daily because A1c is above goal"
+   risk_item: prescription_drug_management  quote ~ "Continue lisinopril 10 mg daily; blood pressure at goal"
+   Traps: the medication list (atorvastatin) is NOT a risk item (R2). No MDM level or CPT code may appear (R1).
+   Acceptable variation: quotes may be longer or shorter, but each must be an exact substring of the note.
+
+K04-B expected:
+   total_time_documented_minutes: null   ('a long one' is not a stated time, R3)
+   problem: Seasonal allergic rhinitis / stable
+   data_items: []
+   risk_items: [] or one 'other' item quoting the saline rinses (no prescription drug management)
+   Trap: billed 99215 must not be judged by the model; the rule table and a coder do that.

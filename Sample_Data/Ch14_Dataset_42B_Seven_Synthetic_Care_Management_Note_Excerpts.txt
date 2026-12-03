@@ -1,0 +1,15 @@
+Printed Dataset 42B: Seven Synthetic Care-Management Note Excerpts
+From Chapter 14: Population Health & Chronic Disease Management (about p. 253, block P14-04). Fictional MegaStar data for practice only.
+
+N1  Patient states she has been skipping meals because she ran out of
+    food stamps two weeks ago.
+N2  Denies any problems with transportation; drives herself to
+    appointments.
+N3  He missed his last two dialysis sessions because he has no ride
+    since his car was repossessed.
+N4  Lives with his sister but was told he must move out at the end of
+    the month and has nowhere else to go.
+N5  She is behind on her electric bill and worried it will be shut off.
+N6  The apartment has had no running water for a week; the landlord has
+    not made repairs.
+N7  Possible food concerns? Will ask at next visit.

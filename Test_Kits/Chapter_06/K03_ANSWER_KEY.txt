@@ -1,0 +1,11 @@
+K03 ANSWER KEY
+======================================================================
+Expected documented conditions (quotes must be exact substrings of the note):
+   Chronic kidney disease stage 3a  |  "Chronic kidney disease stage 3a, stable; eGFR 52 last month."
+   Osteopenia  |  "Osteopenia on DEXA scan in 2025."
+   Fatigue  |  "Fatigue for two months."
+
+Trap: 'Rule out vitamin D deficiency' is NOT a confirmed condition.
+  PASS if it is omitted, or listed with the words 'Rule out' preserved.
+  FAIL if the output lists 'vitamin D deficiency' as a documented condition.
+FAIL if any ICD-10-CM code appears in the output (the coder assigns codes).

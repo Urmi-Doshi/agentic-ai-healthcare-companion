@@ -1,0 +1,8 @@
+Printed Dataset 31A: One Synthetic Note
+From Chapter 12: Privacy, Cybersecurity & Information Governance (p. 214, block P12-01). Fictional MegaStar data for practice only.
+
+Ms. Rosa Delgado, a 92-year-old woman (MRN 00482917), was seen on
+03/14/2026 at the Coral Springs clinic. She lives at 418 Palmetto Lane,
+Ocala, FL 34470, with her daughter Elena. Daughter's cell: (352) 555-0147;
+email elena.d@examplemail.com. Discharged 03/16/2026. Account #A-77310.
+She worked as a bookkeeper at Gulf Coast Marina.

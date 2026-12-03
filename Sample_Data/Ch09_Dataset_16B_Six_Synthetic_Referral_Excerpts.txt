@@ -1,0 +1,15 @@
+Printed Dataset 16B: Six Synthetic Referral Excerpts
+From Chapter 9: Clinical Operations II: Care Logistics & Scheduling Optimization (about p. 167, block P09-01). Fictional MegaStar data for practice only.
+
+R1  Referral to Cardiology for evaluation of new atrial fibrillation.
+    Referring NPI 1234567893. Attached: EKG, office note.
+R2  Please see in Orthopedics for knee pain x 6 months.
+    Referring NPI 1987654328. Attached: office note.
+R3  Refer to GI for colonoscopy, positive FIT.
+    Referring NPI 1456789021. Attached: FIT result, office note.
+R4  Endocrinology referral, uncontrolled diabetes. URGENT per PCP.
+    Referring NPI 1765432103. Attached: labs, office note.
+R5  Refer to heart doctor for chest pain on exertion.
+    Referring NPI 1122334455. Attached: office note, EKG.
+R6  Refer to sleep clinic for snoring and daytime fatigue.
+    Referring NPI 1456789027. Attached: office note.

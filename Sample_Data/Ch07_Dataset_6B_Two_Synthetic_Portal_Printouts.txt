@@ -1,0 +1,17 @@
+Printed Dataset 6B: Two Synthetic Portal Printouts
+From Chapter 7: Revenue Cycle Operations II: Mid-Revenue Integrity & Charge Auditing (p. 130, block P07-02). Fictional MegaStar data for practice only.
+
+P1  EVERGLADE MUTUAL HEALTH - MEMBER BENEFITS SUMMARY
+Member: MEMBER D   ID: EMH000444   Plan: Everglade Choice HMO
+Coverage effective 01/01/2026 through 12/31/2026.
+Annual deductible: $1,000.00. Deductible remaining: $250.00.
+Office visit copay: $30.00. Coinsurance after deductible: 20%.
+Out-of-pocket maximum: $5,000.00.
+
+P2  CORAL KEY HEALTH INSURANCE - PORTAL BENEFITS PAGE
+Member: MEMBER E   ID: CKH000555   Plan: Coral Key Basic
+Coverage dates: 03/01/2026 - 02/28/2027
+Deductible: $2,500 (individual). Remaining: $1,900.
+Coinsurance: 30% after deductible.
+Out-of-pocket max: $7,000.
+Office visits: see plan documents.

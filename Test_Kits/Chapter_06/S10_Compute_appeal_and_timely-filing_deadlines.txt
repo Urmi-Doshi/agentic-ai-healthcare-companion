@@ -1,0 +1,26 @@
+S10  Scenario: Compute appeal and timely-filing deadlines (formula)
+======================================================================
+All names, payers, identifiers and records in this kit are fictional (MegaStar synthetic data).
+Never paste real patient information into an AI tool.
+
+----------------------------------------------------------------------
+TEST CASE S10
+----------------------------------------------------------------------
+I use Google Sheets. Compute the appeal deadline as the denial date plus the payer's
+appeal window in days, looked up by payer on tab Payer_Rules, and flag deadlines
+within 10 days.
+Columns: B = payer, C = denial date
+Write ONE formula. Explain each part in plain English, then give 5 test
+rows, including edge cases, with the expected result for each.
+(For a fixed test, use cell F1 as the as-of date instead of TODAY(); F1 = 2026-12-01.)
+
+Tab Payer_Rules:  A = payer, B = appeal window (days)
+  Riverbend Health Alliance | 60
+  MegaStar Health Plan      | 90
+  Sunrise Mutual Health     | 180
+Main tab rows (B = payer, C = denial date):
+  Row 2: Riverbend Health Alliance | 2026-10-05
+  Row 3: MegaStar Health Plan      | 2026-09-15
+  Row 4: Sunrise Mutual Health     | 2026-06-01
+  Row 5: Lakeview Community Plan   | 2026-11-01
+  Row 6: MegaStar Health Plan      | (blank)

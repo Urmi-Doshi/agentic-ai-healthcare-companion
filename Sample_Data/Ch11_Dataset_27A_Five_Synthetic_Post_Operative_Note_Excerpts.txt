@@ -1,0 +1,9 @@
+Printed Dataset 27A: Five Synthetic Post-Operative Note Excerpts
+From Chapter 11: Quality Governance, Auditing & Surveillance Registries (about p. 202, block P11-03). Fictional MegaStar data for practice only.
+
+E1  POD 9: wound erythema with purulent drainage at the superficial
+    incision; started cephalexin.
+E2  POD 12: right leg swelling; duplex ultrasound positive for DVT.
+E3  POD 6: incision clean, dry and intact; no signs of infection.
+E4  POD 8: fascial dehiscence noted; patient returned to the OR.
+E5  POD 14: patient reports calf soreness; duplex ultrasound negative.

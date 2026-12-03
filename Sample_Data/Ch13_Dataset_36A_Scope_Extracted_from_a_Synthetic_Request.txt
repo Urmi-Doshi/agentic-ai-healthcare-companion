@@ -1,0 +1,9 @@
+Printed Dataset 36A: Scope Extracted from a Synthetic Request
+From Chapter 13: Legal, Credentialing & Institutional Ethics (p. 231, block P13-01). Fictional MegaStar data for practice only.
+
+{ "patient_mrn": "MS-204417",
+  "quote_mrn":   "records of Daniel R. Ashford, MRN MS-204417",
+  "start_date":  "2025-01-01",  "end_date": "2025-06-30",
+  "quote_dates": "for dates of service January 1, 2025 through June 30, 2025, inclusive",
+  "record_types": ["ED record", "Radiology report", "Billing statement"],
+  "quote_types": "emergency department records, radiology reports, and billing statements" }
